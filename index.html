@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NextStep AI Hub</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            font-family: 'Segoe UI', sans-serif;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        h1 { font-size: 3rem; margin-bottom: 10px; text-shadow: 0 4px 10px rgba(0,0,0,0.3); }
+        p { font-size: 1.2rem; opacity: 0.9; margin-bottom: 50px; }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); /* 3 cards per row */
+            gap: 25px;
+            max-width: 1000px;
+            width: 90%;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 16px;
+            padding: 30px;
+            text-align: center;
+            text-decoration: none;
+            color: white;
+            transition: transform 0.3s, background 0.3s;
+            cursor: pointer;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.2);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        .icon { font-size: 3rem; margin-bottom: 15px; display: block; }
+        .title { font-size: 1.5rem; font-weight: bold; display: block; margin-bottom: 10px; }
+        .desc { font-size: 0.9rem; opacity: 0.8; line-height: 1.4; display: block; }
+    </style>
+</head>
+<body>
+
+    <h1>🚀 NextStep AI</h1>
+    <p>Select an AI Agent to accelerate your career journey</p>
+
+    <div class="grid-container">
+        <a href="resume.html" class="card">
+            <span class="icon">📄</span>
+            <span class="title">Resume Agent</span>
+            <span class="desc">Upload your PDF and get instant feedback to beat the ATS.</span>
+        </a>
+
+        <a href="jobmatch.html" class="card">
+            <span class="icon">💼</span>
+            <span class="title">Job Matching</span>
+            <span class="desc">Find the perfect roles based on your unique skills.</span>
+        </a>
+
+        <a href="interview.html" class="card">
+            <span class="icon">🎤</span>
+            <span class="title">Interview Prep</span>
+            <span class="desc">Practice tough questions with an AI career coach.</span>
+        </a>
+
+        <a href="planning.html" class="card">
+            <span class="icon">📅</span>
+            <span class="title">Job Planning</span>
+            <span class="desc">Get a structured weekly plan to organize your search.</span>
+        </a>
+
+        <a href="skillsgap.html" class="card">
+            <span class="icon">📈</span>
+            <span class="title">Skills Gap</span>
+            <span class="desc">Discover what skills you are missing for your target role.</span>
+        </a>
+    </div>
+
+</body>
+</html>
